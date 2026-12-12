@@ -1,0 +1,55 @@
+# Personal data of the portable app: API key, browser token, archives, logs.
+data/
+
+__pycache__/
+*.pyc
+.pytest_cache/
+build/
+dist/
+*.spec
+*.log
+*.tmp
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Local build artifacts and private user files
+*.pyo
+*.bak
+*.old
+*.pem
+*.key
+*.pfx
+*.p12
+*.part
+*.zip
+*.7z
+*.rar
+*.egg-info/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+
+# Local maintainer documents and private QA evidence
+/.local/
+/AGENTS.local.md
+/docs/QA_SKYRIM_ACCEPTANCE_RU.md
+/docs/UNIVERSAL_ACCEPTANCE_RU.md
+/docs/BETA*_HANDOFF_RU.md
+/docs/NEXUS_REGISTRATION_DRAFT.md
+/docs/private/
+
+# Generated runtime and local diagnostic output
+runtime/
+logs/
+backup/
+backups/
+staging/
+*.dmp
+*.har
+*.sqlite
+*.sqlite3
+.coverage.*

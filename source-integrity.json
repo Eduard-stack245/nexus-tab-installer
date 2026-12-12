@@ -1,0 +1,651 @@
+{
+  "files": {
+    ".gitattributes": [
+      "3af45e9fd151386e748cdc207f1a08ced12f09840165adc2f788dea19e627254",
+      211
+    ],
+    ".github/workflows/release-checks.yml": [
+      "ac00ed917f5e552d13e1328ddc937325a663c53fde2dd467df60051f57152b37",
+      622
+    ],
+    ".gitignore": [
+      "f9fff1ebd6d7043623b9347ee73ab8cb3bc41a3fb275095107b9f61f993211cc",
+      705
+    ],
+    "CHANGELOG.md": [
+      "c51b81ee4a10526e0cdcef4713b057a8053503340440a1578dfcfe108ef1e2bc",
+      2919
+    ],
+    "LICENSE": [
+      "bce54fafd90768b55f6dcc25e0edcfc41afa20486ba9a43100e6afd6f5f212ee",
+      1069
+    ],
+    "README.md": [
+      "eecd4120a5f034b6983661b89b02840129c4bee481313d01b18f177a78c1e9ba",
+      7959
+    ],
+    "README_UK.md": [
+      "187abb157142f4979253097c1cf919084e477ab021905b838d7b1931ae4b633a",
+      13230
+    ],
+    "SECURITY.md": [
+      "5f69aaa535c591e40b99b28b5d10fa1ee6b3cc4baf006c97b5da1c0e63833e31",
+      1214
+    ],
+    "START.bat": [
+      "498fa594bee4f30895a2c2ff064094fd05d08f4210fc8e908a771a35200f6230",
+      1193
+    ],
+    "docs/BROWSER_SETUP_GUIDE.html": [
+      "ae150114e64bd5880cb7f31be00fcc2d937c8dddfaf7df4256d7bbdd706e5dba",
+      831
+    ],
+    "docs/BROWSER_SETUP_GUIDE_EN.html": [
+      "e6a13123c1feda38512fdb79cc2bca708e92724f7f69e6f2ccbd7dd2cd28708f",
+      6598
+    ],
+    "docs/BROWSER_SETUP_GUIDE_UK.html": [
+      "c993d4721e7912b42df05f1f156c934feb2e4724d8e14564915ac02a8a6a1e23",
+      8951
+    ],
+    "docs/DEVELOPMENT.md": [
+      "9ee4e77640d6c82154a5381642c75eefce0688a716b1b466dc5393e5baef2df6",
+      4934
+    ],
+    "docs/SETTINGS.md": [
+      "cac80db778bd86a391c1bbd1f655ab5df4d9717f7b0b32ea14652d1dcd6797f0",
+      4045
+    ],
+    "docs/flags/ua.svg": [
+      "dc41b80c82a4d89c63e8704e129e0e3f331d3fa49825c092461534dbd1d996bc",
+      180
+    ],
+    "extensions/chromium/auto_download.js": [
+      "90754e88397e20c82c5a42a2649a3aa6ebfc52ab0a23aba4f5aa6c32fefd20bc",
+      28366
+    ],
+    "extensions/chromium/auto_free_content.js": [
+      "f3e77c12837a3c60e2c173bd6e8e318fe8fbb763924c070893c005a6847bd88b",
+      18298
+    ],
+    "extensions/chromium/background.js": [
+      "0bdaa9cd376caeec26e1aa2955e9468e6a442684b5b0dd9787e6d6a783f78467",
+      13846
+    ],
+    "extensions/chromium/bookmark_tree.js": [
+      "52643e5bc34d1fbdfbf8e6ac4c9c136cdccf34eb9e18bda336a345c3966f9b89",
+      6464
+    ],
+    "extensions/chromium/bookmarks.css": [
+      "809ede63cd473e21d81f8b62529e9a6144dbc59883721f8fe2e61c6f2688b3fa",
+      3267
+    ],
+    "extensions/chromium/bookmarks.html": [
+      "17e0868fdef6a5ac0ae0f2824caf7456e2491e62514f515197e7dd0d55eaf175",
+      1157
+    ],
+    "extensions/chromium/bookmarks.js": [
+      "d49ebb9160e6313ed63ede2f822fb95402269812ee7f8d70de001553232d38d8",
+      17896
+    ],
+    "extensions/chromium/manifest.json": [
+      "a14f6469da9399501774b7ef04c0badc28cceeb9de80fe568fa3bcf555bfa099",
+      816
+    ],
+    "extensions/chromium/popup.html": [
+      "4e0dec288504c6e1357e81bd335cdc3bc462a05df38431381559dcd3ba29d86e",
+      809
+    ],
+    "extensions/chromium/popup.js": [
+      "74247ff7560aaa1e0f984db8cf55d2ba288af9d4586aed023b5f019a25e4a445",
+      14254
+    ],
+    "extensions/firefox/auto_download.js": [
+      "90754e88397e20c82c5a42a2649a3aa6ebfc52ab0a23aba4f5aa6c32fefd20bc",
+      28366
+    ],
+    "extensions/firefox/auto_free_content.js": [
+      "f3e77c12837a3c60e2c173bd6e8e318fe8fbb763924c070893c005a6847bd88b",
+      18298
+    ],
+    "extensions/firefox/background.js": [
+      "0bdaa9cd376caeec26e1aa2955e9468e6a442684b5b0dd9787e6d6a783f78467",
+      13846
+    ],
+    "extensions/firefox/bookmark_tree.js": [
+      "52643e5bc34d1fbdfbf8e6ac4c9c136cdccf34eb9e18bda336a345c3966f9b89",
+      6464
+    ],
+    "extensions/firefox/bookmarks.css": [
+      "809ede63cd473e21d81f8b62529e9a6144dbc59883721f8fe2e61c6f2688b3fa",
+      3267
+    ],
+    "extensions/firefox/bookmarks.html": [
+      "17e0868fdef6a5ac0ae0f2824caf7456e2491e62514f515197e7dd0d55eaf175",
+      1157
+    ],
+    "extensions/firefox/bookmarks.js": [
+      "d49ebb9160e6313ed63ede2f822fb95402269812ee7f8d70de001553232d38d8",
+      17896
+    ],
+    "extensions/firefox/manifest.json": [
+      "fd7d60df1bc342507159a7c41751cdf29e946133ac691e7b68665ac6119d6d42",
+      1072
+    ],
+    "extensions/firefox/popup.html": [
+      "4e0dec288504c6e1357e81bd335cdc3bc462a05df38431381559dcd3ba29d86e",
+      809
+    ],
+    "extensions/firefox/popup.js": [
+      "74247ff7560aaa1e0f984db8cf55d2ba288af9d4586aed023b5f019a25e4a445",
+      14254
+    ],
+    "manager_plugins/mo2/__init__.py": [
+      "7048f64a3eb65b849836dab352ef8241ff8929c1f8156c6978ff5797b92935a8",
+      71244
+    ],
+    "manager_plugins/vortex/index.js": [
+      "40b62c34402634c21749e9ff8ec37b0c936ae5609dac36b733ef5fda2a96d314",
+      78176
+    ],
+    "manager_plugins/vortex/info.json": [
+      "326cce05c8ceae1258d3dacd627d53621133e8ea7a278e121d2f5127c7e1903a",
+      162
+    ],
+    "pyproject.toml": [
+      "91560b22b05a560961d6d8f356abc89fc3f6341eac58e105418843234da3056c",
+      1200
+    ],
+    "requirements.txt": [
+      "58fb16da9336d6b7d6b39ee5402160dd8dc172f38e8d0466e293c54325c495a9",
+      448
+    ],
+    "scripts/UNINSTALL.bat": [
+      "9d3f75e68dd7084db71ce73d44be190ab44d3f53fdaf6a5174916389d02e9564",
+      198
+    ],
+    "scripts/UNINSTALL.ps1": [
+      "1fc8aa02d656d59ba774e770a8339d35e8bb11bf7657b7038e725fbe555df178",
+      8928
+    ],
+    "scripts/UPDATE.bat": [
+      "82396060f8f56d673a41305e959b833621a6d0ce75488199f45a2d24202f298c",
+      924
+    ],
+    "scripts/nxm_entry.py": [
+      "7be8a702ca4bc6140c9436b1ba7d091fa4fc126bd870d76170792654994ac959",
+      283
+    ],
+    "scripts/portable_update.py": [
+      "462bb570dfba9d20061d4667f53fd44187ac327e3523ded868657929f0dc7926",
+      28739
+    ],
+    "scripts/setup_windows.bat": [
+      "50f79e69a006ad62bd6e1098e8ec327b0aaa0bbad745f79e7007b1af369f9b55",
+      215
+    ],
+    "src/nexus_tab_installer/__init__.py": [
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      0
+    ],
+    "src/nexus_tab_installer/browser/__init__.py": [
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      0
+    ],
+    "src/nexus_tab_installer/browser/auto_free.py": [
+      "55918aef18dfce43906bb9b554d36c01bc94f34844b13b0a4180c088a5c21c22",
+      33073
+    ],
+    "src/nexus_tab_installer/browser/browser_setup.py": [
+      "e85875396e442357d2a4e0ae10dbe84c22f50e862b78e3f0bed564a2bc77a3eb",
+      4612
+    ],
+    "src/nexus_tab_installer/browser/import_server.py": [
+      "2020fcd544bf51a96b05e9467df2d12d614416ddd89f6f99bdda6f2a7f88cdd0",
+      16345
+    ],
+    "src/nexus_tab_installer/browser/pacing.py": [
+      "aa9ebaf1d865661ebc009b8e497b2c6ee18c18a37a3c1b469f13ec5516af8f32",
+      10818
+    ],
+    "src/nexus_tab_installer/browser/pairing.py": [
+      "ea8de749938b21e52091e10436518f35dd28482424e1b26abc33cfccc6c92d6e",
+      3209
+    ],
+    "src/nexus_tab_installer/browser/tab_snapshots.py": [
+      "bece30b1c34d41f128da2b0a4e079b5c789c032e2de067bf12cbd90579a998a9",
+      4695
+    ],
+    "src/nexus_tab_installer/browser/ui_actions.py": [
+      "87291f5712196dae83fa683b1f419dc1480e8fc5e8134b85adc458de55df19d6",
+      2104
+    ],
+    "src/nexus_tab_installer/browser/windows_tabs.py": [
+      "ac7fd0bad84700df59d687c33758eea72fa2f7cd25ccb0d6fa33b26140ae4e81",
+      16241
+    ],
+    "src/nexus_tab_installer/core/__init__.py": [
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      0
+    ],
+    "src/nexus_tab_installer/core/archive_diagnostics.py": [
+      "ad74d4750efe35fa59d07344f08f271c24ee7c922751feb19c803fd0fea42177",
+      2498
+    ],
+    "src/nexus_tab_installer/core/batch_recovery.py": [
+      "d701fa1695449217cb0fcbaa00ef764050c7a7b9490392e4218a81b3dc4b24e6",
+      5538
+    ],
+    "src/nexus_tab_installer/core/disk_space.py": [
+      "7f9010cff03259f516c4778108609214ca0eac1e7b61f5cd06e897ec14d2e869",
+      2794
+    ],
+    "src/nexus_tab_installer/core/display.py": [
+      "11f617084e0ded7619ffbb91728b8a9f2302e3b07a52f7266e1fd2cb94296904",
+      1270
+    ],
+    "src/nexus_tab_installer/core/file_catalog.py": [
+      "89ec62da11a01091b558cf8c07c67d1def5c0ff9a82a0db3186bfda1945f7f6d",
+      5341
+    ],
+    "src/nexus_tab_installer/core/file_kinds.py": [
+      "c6dbed703d03ac5d301002ae581d22ee08bba15b102b76d14daeed982d9690b4",
+      1063
+    ],
+    "src/nexus_tab_installer/core/file_selection.py": [
+      "c05116b7f39cd3c05b6de964a2d4d6e686f9fe7c2b82b6dd0def8dfbc0b75585",
+      1039
+    ],
+    "src/nexus_tab_installer/core/game_profiles.py": [
+      "89c96e9b5b17a77786bce6e095c8b4d0f85e065fb63b2c70d90978ce63ceb5e0",
+      14033
+    ],
+    "src/nexus_tab_installer/core/history_travel.py": [
+      "7ab6993f718f6e514f3dca40d593f96f44a21c3a25f375c131fccdff2054d6a1",
+      4416
+    ],
+    "src/nexus_tab_installer/core/hotkeys.py": [
+      "7bc8e3c8d3796c0aacc5e8612a141a1a3cff1243709721119f8dda311fb53fbf",
+      5587
+    ],
+    "src/nexus_tab_installer/core/install_plan.py": [
+      "49082fee55fc9120f4e2f79f0742745b3f0e3143c8091bf9a872c7bc8a243fd6",
+      4715
+    ],
+    "src/nexus_tab_installer/core/library_view.py": [
+      "8676af5bd234688f6f22c168cf98fc4db4c3412d53d663a4ea2b9a76e0884301",
+      8012
+    ],
+    "src/nexus_tab_installer/core/links.py": [
+      "90e1f89f03eb2f8b8355bdbead564e4f62a4e0855cf4122ec8d8eac575b8755d",
+      5125
+    ],
+    "src/nexus_tab_installer/core/local_archive_import.py": [
+      "ea39ec8540ec77b71c043dc115a7df41715dc861f1ae8fd38fdf97b0f77828d8",
+      5362
+    ],
+    "src/nexus_tab_installer/core/locations.py": [
+      "506adf3b648239742f87d37aeaa6e384843d5f8d524e98c247a33ecb09428a0c",
+      2841
+    ],
+    "src/nexus_tab_installer/core/metadata_values.py": [
+      "9e6a6633b45c9e5933925cc037bb6daf874796a740fa33dacb53a772a5185009",
+      305
+    ],
+    "src/nexus_tab_installer/core/named_collections.py": [
+      "f8453ff26f7a33666dd99090be5a564ce679d22e259e97beee9df3085ec2785b",
+      8738
+    ],
+    "src/nexus_tab_installer/core/paths.py": [
+      "ad73521a5860a74771d4818f8891625542e57714d79b7effc523fc5ee9c4449a",
+      2936
+    ],
+    "src/nexus_tab_installer/core/portable_backup.py": [
+      "68e93f477e8f8641955fbc4926e4154633f4ceea43259bd06a3b196c595e960a",
+      15498
+    ],
+    "src/nexus_tab_installer/core/portable_update.py": [
+      "09011747b9fd4d309c3bfde164cb50a716ee271e01eee87036f3440c3d735508",
+      406
+    ],
+    "src/nexus_tab_installer/core/recovery_center.py": [
+      "997b3606b4f78c601d127240e83c4b7237715f1bbc76f1600f7646e7e23482b3",
+      13663
+    ],
+    "src/nexus_tab_installer/core/requirements.py": [
+      "93ef0d64de61e1943a77e39428d07cb498695c8d302c2212e3514c03af3e6b1c",
+      4316
+    ],
+    "src/nexus_tab_installer/core/session_library.py": [
+      "ee9edf1933efdf3e2aa4988ccde0b04c4af553749d5ae546fde98330db44d900",
+      14105
+    ],
+    "src/nexus_tab_installer/core/session_migration.py": [
+      "e4876d2351ce5936e967ad13c5ef1bd7725e8bcbd0ef8db8cb9b0ffc11016e5f",
+      6582
+    ],
+    "src/nexus_tab_installer/core/session_undo.py": [
+      "24fd8eb2159b563da5f91796869c96d20486edeb6e5c693e31c9cad50e6054e2",
+      11922
+    ],
+    "src/nexus_tab_installer/core/settings.py": [
+      "b84f77e4a6a9488cee6be4bb67dcf9f1179fe7eb306bb70b95d5e1c7cd53216a",
+      2747
+    ],
+    "src/nexus_tab_installer/core/settings_transfer.py": [
+      "5810c68322f1cb1bee5466d0eb40380e840be6148aac99390e7db0fcf49ea774",
+      7311
+    ],
+    "src/nexus_tab_installer/core/stage_origin.py": [
+      "74be643af9fc5cd7bab82010e8b4d8f1d454eaf1975d066e13c2c6c0e48f6026",
+      2749
+    ],
+    "src/nexus_tab_installer/core/storage_cleanup.py": [
+      "f298f974119eef1b7ab0be742f0d4b319e665659c421ff52dfbfd9c60e6eb6a0",
+      5370
+    ],
+    "src/nexus_tab_installer/core/storage_duplicates.py": [
+      "2055650254e5421a9d851879ea53e7a37aeb627df7c18eff536a9337462c64d7",
+      8610
+    ],
+    "src/nexus_tab_installer/core/storage_maintenance.py": [
+      "ddcc5769f38c9bd232e99477ad478c658f4dc4e4e757d384c7f3d04cddeb2506",
+      5695
+    ],
+    "src/nexus_tab_installer/core/storage_usage.py": [
+      "27088626ec46069c06e5c3cb61c4ca0b5e15f2ad8a0a9068d736493618462431",
+      7905
+    ],
+    "src/nexus_tab_installer/core/temporary_quarantine.py": [
+      "926389d44545d2a7b58f48e2eb7097d722c73f6b81def4e1f564897248cc4750",
+      19347
+    ],
+    "src/nexus_tab_installer/core/trace.py": [
+      "404fd39a70dbbb21ce220bfa2a5da8e263101688a4b3c27c4be90acd743a3cce",
+      41619
+    ],
+    "src/nexus_tab_installer/core/updates.py": [
+      "3dc149aaa3455266f98ac3f2e2028655f46c827e0d53814571d24ac22b3d44f7",
+      5547
+    ],
+    "src/nexus_tab_installer/core/workflow_session.py": [
+      "82231c3adba751d8ad1deb3ef7cb4288e348a42dcc87b6f8dfce9431b22ce875",
+      4382
+    ],
+    "src/nexus_tab_installer/core/workspace_view.py": [
+      "09e51a0fb4a065892cd07c8bae3e8128a24f1ad16aba7564b868bcda9e7d62aa",
+      3056
+    ],
+    "src/nexus_tab_installer/downloads/__init__.py": [
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      0
+    ],
+    "src/nexus_tab_installer/downloads/archives.py": [
+      "d64750f687db07bd40b6425acbcfd4ac4b3186698d393d69b0a5129f1bdc4228",
+      29757
+    ],
+    "src/nexus_tab_installer/downloads/browser_watcher.py": [
+      "e97bdedff4bcfd52a05f1a44fc39fb2d1d826e1911c40dae4d1b0625a094c160",
+      5820
+    ],
+    "src/nexus_tab_installer/downloads/export.py": [
+      "ec85933b1e8b47951ccf596b9fae096805042c77d90f81db42273b8538647d22",
+      3605
+    ],
+    "src/nexus_tab_installer/downloads/history_location.py": [
+      "69a99ce515785de7f567ea97a08a8690d7dc80e901767898476ea2c279ee87aa",
+      1871
+    ],
+    "src/nexus_tab_installer/downloads/importer.py": [
+      "d39cae4eada9b0487475904bf83c78424459da41e12c79d14471974306e62e20",
+      1851
+    ],
+    "src/nexus_tab_installer/downloads/integrity.py": [
+      "900961187e512d32624fe07d8b442d697348cd94c28ee193789a3f8afec08c42",
+      9514
+    ],
+    "src/nexus_tab_installer/downloads/library.py": [
+      "af182c61475f93723c6c6b63144c9020083573b999d5520a1c7e8d446c2921d2",
+      498
+    ],
+    "src/nexus_tab_installer/downloads/plugin_masters.py": [
+      "335ec5f15226657e687479036835f156b30c5db3bddf3cb4fd8c1a07ed229adf",
+      6735
+    ],
+    "src/nexus_tab_installer/downloads/queue.py": [
+      "e1085d52d51f118123b2bad1e8bd7c21720c344936fdb61bba93c21e50c709fa",
+      24123
+    ],
+    "src/nexus_tab_installer/downloads/rar_decoder.py": [
+      "a79c0b6180a5f442e7c9515a08b11e622883e7d902a241b0c2fcb636a07e2354",
+      6677
+    ],
+    "src/nexus_tab_installer/downloads/transfer.py": [
+      "b4569c59848bce35293ad6cc3b3e95e4e51d7cded7d53f2f600833ad68ee6277",
+      15314
+    ],
+    "src/nexus_tab_installer/integrations/__init__.py": [
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      0
+    ],
+    "src/nexus_tab_installer/integrations/bridge_recovery.py": [
+      "299170d86335762d880e947d914a2484174c158812c5c887c3b8571104f8c672",
+      8017
+    ],
+    "src/nexus_tab_installer/integrations/delivery.py": [
+      "243d6dde572a30d7a67346d614e8e7af203aa8046f18caeffbd69323adf04784",
+      12082
+    ],
+    "src/nexus_tab_installer/integrations/dependency_graph.py": [
+      "16eb3ded4af4d4e970f704f2b868d7e3cef0dcbc45e7846aae6756dc6934c7ff",
+      6941
+    ],
+    "src/nexus_tab_installer/integrations/destinations.py": [
+      "248bf28c3b052bb9c9c972721284ddddab8ad74da40506ebcd25b7e84fb2d7f6",
+      6440
+    ],
+    "src/nexus_tab_installer/integrations/discovery.py": [
+      "29a458f95a4a98ac4c65b4ef6697d4212d42280f9adfc9b6b25eee84e6dcf526",
+      2911
+    ],
+    "src/nexus_tab_installer/integrations/extender_core.py": [
+      "c4a75a79a5f5260aaaad5078ba8cde8cb23328890058a32fe49efa92a798eaae",
+      5366
+    ],
+    "src/nexus_tab_installer/integrations/file_dependencies.py": [
+      "620f4ef61a622892bf32bdb5a56a422bc36ccf7ec9a2edc1ab81a0824d576e26",
+      5730
+    ],
+    "src/nexus_tab_installer/integrations/fomod.py": [
+      "2456b0d376b00e705c55afc4130a2a50146fee98ca2ebd9dd80649c28f6ac14c",
+      48446
+    ],
+    "src/nexus_tab_installer/integrations/fomod_requirements.py": [
+      "8605b0e03ee90b1589fe7e7f3ab23380534db5a681cdae684e5662662b5c4748",
+      9314
+    ],
+    "src/nexus_tab_installer/integrations/game_adapters.py": [
+      "9e0760fe28ab147d383c2a9b9759adf9e4d834b7939ba59be16ad8836be73177",
+      3470
+    ],
+    "src/nexus_tab_installer/integrations/game_version.py": [
+      "9893f9f1593870cd4abafec525fa3cd319d4bc76024ecee2fe31b6920c3c99d7",
+      13889
+    ],
+    "src/nexus_tab_installer/integrations/install_preflight.py": [
+      "18656c73be55379d7049d64295e021c9e89eb170522a27bd0fd1e6df7c35950b",
+      2670
+    ],
+    "src/nexus_tab_installer/integrations/installation_audit.py": [
+      "56ed0d8bec530a04518edec18e0766f3aa5204eba9672b78b06fdfe26771dd08",
+      5693
+    ],
+    "src/nexus_tab_installer/integrations/installed.py": [
+      "70f62702228d8ae0c8330925a0add8cebeff754a2c72e91e2a51d7a9dd4628ce",
+      2537
+    ],
+    "src/nexus_tab_installer/integrations/managed_install.py": [
+      "4476ae9f92a4baf6c3e10a466a4ccca935b042d7bb0b9ec95c81dfdbdb51305c",
+      27477
+    ],
+    "src/nexus_tab_installer/integrations/manager_bridge.py": [
+      "4033de5ce53a76abfef26fc2b2c81a8b1d8340c5957aa9f0ae7e382b172cbe21",
+      55695
+    ],
+    "src/nexus_tab_installer/integrations/manager_ordering.py": [
+      "c3b45ea4ac739122b96df685d5220b018074521b4ec879ef3b5dbe09f8ae68c3",
+      11873
+    ],
+    "src/nexus_tab_installer/integrations/manager_plugin_install.py": [
+      "5656c3348614ac831dadf597645113c9095a81fd57d4c22b3020ff01107eb35d",
+      16736
+    ],
+    "src/nexus_tab_installer/integrations/manager_reconcile.py": [
+      "80e65aa876936ae3958abf88e3283949853c9c50af0a9bc0c48858c6f01ca50d",
+      17666
+    ],
+    "src/nexus_tab_installer/integrations/mo2_install.py": [
+      "825c3b41244657a48913f22cc12ed899e68e82e9a6867261f9e777e94d775341",
+      38502
+    ],
+    "src/nexus_tab_installer/integrations/native_file_audit.py": [
+      "6244c4e945c9ac0aac85c235f1f084f1672af953306d203bf43a4b38df271b83",
+      5150
+    ],
+    "src/nexus_tab_installer/integrations/native_install_queue.py": [
+      "2f93bda6d6f7b71b8f58682c4141a965230a5ae44905f2388d742af98354b53e",
+      9560
+    ],
+    "src/nexus_tab_installer/integrations/native_queue_store.py": [
+      "bdf3aea83a4b9625e9ba97b76900e1b280c90af39c4c443dce1b4a0b5bc68821",
+      9352
+    ],
+    "src/nexus_tab_installer/integrations/pending_install_recovery.py": [
+      "2e9d0e318b707d3249c7dbf7d82b6ba787b2d1704cb71f4608d4646b24692b45",
+      17570
+    ],
+    "src/nexus_tab_installer/integrations/plugin_order.py": [
+      "8b026708e853b5c7f3861ebbb99b195f264eeeb6061cc77ab3d41a7a3e1f0953",
+      5072
+    ],
+    "src/nexus_tab_installer/integrations/recovery_archive.py": [
+      "27757e2221abc273faf0dcd93699b76a88a64cb5e955b347d4fb7bc67f6c573b",
+      11932
+    ],
+    "src/nexus_tab_installer/integrations/rollback_preview.py": [
+      "f644b45d3adec3be3c28727ffbaf74ae744a6fe90e33c69030a73972cb58115d",
+      17990
+    ],
+    "src/nexus_tab_installer/integrations/vortex.py": [
+      "ce4f6d711ebbee0c27b870e25797de63a659145d429eb7efbaeb7f89d009e19c",
+      9328
+    ],
+    "src/nexus_tab_installer/nexus/__init__.py": [
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      0
+    ],
+    "src/nexus_tab_installer/nexus/api.py": [
+      "3ba07c0229120fe8e0760738554bfcc3f9ce169367b24a767df2108405a189e3",
+      4911
+    ],
+    "src/nexus_tab_installer/nexus/free_workflow.py": [
+      "c40d12304c669bf6a7b74a2767fe7b1e6aa8aeea05d89dc5b1fa488a6edf6c80",
+      2801
+    ],
+    "src/nexus_tab_installer/nexus/graphql.py": [
+      "190bb1eeb184e330c86a4dfe18532bcffe6450ff18c85aabdbc0f3dc8d385241",
+      7512
+    ],
+    "src/nexus_tab_installer/nexus/nxm_inbox.py": [
+      "e736e4bb4ffde7898dce2d52f6a3d066579c0a3bd1605fcbcdd741265c9b2493",
+      2032
+    ],
+    "src/nexus_tab_installer/platform/__init__.py": [
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      0
+    ],
+    "src/nexus_tab_installer/platform/browser_setup.py": [
+      "81be19bcbde20699ab0a12895a09ba41d11306303d35df29cd8e842d33b8d0da",
+      4988
+    ],
+    "src/nexus_tab_installer/platform/browser_window.py": [
+      "4b20dbe0093ca24607920b98094730c6c40943ea300434b5cbd003eeae1e45ac",
+      4393
+    ],
+    "src/nexus_tab_installer/platform/foreground.py": [
+      "09152cd88610ff77a1273c3c2db74382700cc0f7457e09f73e808da378bbc86e",
+      7008
+    ],
+    "src/nexus_tab_installer/platform/keep_awake.py": [
+      "1739716837760e7b32a4cbdf25d5b59c62154f93c70057052b7f147b6ee08449",
+      426
+    ],
+    "src/nexus_tab_installer/platform/notify.py": [
+      "05a8181af0f67d7e540b0f5fe6c2ecd2b31cc0ae9698c66c1ce4d990ef40f69b",
+      2945
+    ],
+    "src/nexus_tab_installer/platform/nxm_handler.py": [
+      "66824f3bcbc4719ad5776ad111d3b4b6e1e3c5c696e913891c7f7b734dbeea04",
+      578
+    ],
+    "src/nexus_tab_installer/platform/nxm_windows.py": [
+      "22e18bf7ccfb7bf0e1165f046677fd8748fb62d5965be726eec4f4e80934eff5",
+      1488
+    ],
+    "src/nexus_tab_installer/platform/recycle.py": [
+      "81528ef6f55f577cc2c1daffdfda9d5b9057dd274f06ebcc48046fbe4a911a24",
+      1327
+    ],
+    "src/nexus_tab_installer/platform/window_geometry.py": [
+      "d63345d9665f9be5a6fdce72654f6276985b592831b7820214a0578ec0bf0699",
+      2274
+    ],
+    "src/nexus_tab_installer/release_info.py": [
+      "3ec66d4f3734dca61609a11f637e3690a6a67e90761deb2659fb9e8783f69a4a",
+      255
+    ],
+    "src/nexus_tab_installer/ui/__init__.py": [
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      0
+    ],
+    "src/nexus_tab_installer/ui/action_history.py": [
+      "cd0a78a48f8f56af9940031d65ac56a7033f3cd49928e1547261b96645f91d54",
+      10070
+    ],
+    "src/nexus_tab_installer/ui/design.py": [
+      "146674422ec39182396fd9cd3cb8e7bd736c9254f11dad23daf13322d57a5c6c",
+      7445
+    ],
+    "src/nexus_tab_installer/ui/flet_app.py": [
+      "b9cb5982d0c23063c247e4724dbf3be1aaa297f266100ab0cc73058dc0aa62cc",
+      727965
+    ],
+    "src/nexus_tab_installer/ui/i18n.py": [
+      "628f7a6bffe3a7a235934c56e58e3975849cdae31579b4269e1370da8a2ec0af",
+      10813
+    ],
+    "src/nexus_tab_installer/ui/input_interactions.py": [
+      "28a16e2a6044ed721077b7c21962ca6d2163b0d780567b5bf57a8a50a0842946",
+      5837
+    ],
+    "src/nexus_tab_installer/ui/lang_en.py": [
+      "1d1389163904fa2da78de939ecc4a91313175b16990056270eefdbace66d892d",
+      345617
+    ],
+    "src/nexus_tab_installer/ui/lang_uk.py": [
+      "d3efa0fef3d1931694f51450395805520ea000694ce350d637bc1c83d5dfeb79",
+      438615
+    ],
+    "src/nexus_tab_installer/ui/shortcut_settings.py": [
+      "f6aecf6925deb49a89e481828e95fb98945be46ff7e753ef527dbbd5bf5b6c93",
+      10655
+    ],
+    "src/nexus_tab_installer/ui/views.py": [
+      "20f2c527e63a5646556b16857f33225818e8a2172a34b72afe36ed98fee3e6ed",
+      39363
+    ]
+  },
+  "format": "nexus-tab-source-v1",
+  "preview": 82,
+  "version": "1.0.0"
+}
